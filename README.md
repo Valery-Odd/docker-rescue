@@ -1,4 +1,4 @@
-# Docker Rescue
+# Docker Rescue (Учебный пример)
 
 
 
