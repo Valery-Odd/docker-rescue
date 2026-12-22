@@ -1,0 +1,12 @@
+[Unit]
+Description=Docker Rescue for %i
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/bash /usr/local/bin/docker-rescue %i --watch
+Restart=no
+
+[Install]
+WantedBy=multi-user.target
